@@ -1,0 +1,6 @@
+{
+  "name": "PRIME GAMES",
+  "description": "Play. Compete. Discover. Achieve. A modern casual gaming platform with instant in-app play, free challenges, leaderboards, and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
